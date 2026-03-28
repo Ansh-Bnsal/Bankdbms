@@ -1,0 +1,5 @@
+flask
+flask-cors
+pyodbc
+pyjwt
+python-dotenv

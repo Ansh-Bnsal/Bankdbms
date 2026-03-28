@@ -1,0 +1,23 @@
+<h2>Deposit</h2>
+
+<input id="acc" placeholder="Account No">
+<input id="amt" placeholder="Amount">
+<button onclick="deposit()">Deposit</button>
+
+<script>
+async function deposit(){
+  await fetch("http://127.0.0.1:5000/api/admin/deposit", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": localStorage.getItem("token")
+    },
+    body: JSON.stringify({
+      acc_no: acc.value,
+      amount: amt.value
+    })
+  });
+
+  alert("Done");
+}
+</script>

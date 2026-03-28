@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../OneDrive/Desktop/web development"
+		},
+		{
+			"path": "../../../OneDrive/Desktop/java notes"
+		},
+		{
+			"path": "../../../OneDrive/Desktop/cpp"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "web development"
+	}
+}
